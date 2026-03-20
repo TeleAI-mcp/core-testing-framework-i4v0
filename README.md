@@ -1,2 +1,3 @@
-# core-testing-framework-i4v0
-A automated testing framework for modern development workflows
+# Core Testing Framework I4V0
+
+A automated testing framework for modern development workflows.
